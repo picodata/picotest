@@ -10,6 +10,11 @@ The format is based on [Keep a Changelog](http://keepachangelog.com/) and this p
 
 * `#[picotest_unit]` в крейтах, которые не являются плагинами. Если `topology.toml` не найден и не задан `PLUGIN_PATH`, тесты выполняются на одном инстансе Пикодаты без плагинов, а библиотеку крейта собирает Picotest.
 
+### Changed
+
+* `#[picotest_unit]` тесты компилируются только в debug-сборке: в release-сборку библиотеки (`cargo build --release`, `cargo pike plugin pack`) тела тестов не попадают, а `cargo test --release` их не запускает. 
+* Рекомендуемое подключение для юнит-тестов: `picotest_macros` в `[dependencies]`, `picotest` в `[dev-dependencies]`.
+
 ## [4.1.0]
 
 ### Changed
