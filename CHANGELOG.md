@@ -4,7 +4,7 @@ All notable changes to this project will be documented in this file.
 
 The format is based on [Keep a Changelog](http://keepachangelog.com/) and this project adheres to [Semantic Versioning](http://semver.org/).
 
-## [Unreleased]
+## [4.2.0]
 
 ### Added
 
@@ -12,7 +12,7 @@ The format is based on [Keep a Changelog](http://keepachangelog.com/) and this p
 
 ### Changed
 
-* `#[picotest_unit]` тесты компилируются только в debug-сборке: в release-сборку библиотеки (`cargo build --release`, `cargo pike plugin pack`) тела тестов не попадают, а `cargo test --release` их не запускает. 
+* `#[picotest_unit]` тесты компилируются только в debug-сборке: в release-сборку библиотеки (`cargo build --release`, `cargo pike plugin pack`) тела тестов не попадают, а `cargo test --release` их не запускает.
 * Рекомендуемое подключение для юнит-тестов: `picotest_macros` в `[dependencies]`, `picotest` в `[dev-dependencies]`.
 
 ## [4.1.0]
